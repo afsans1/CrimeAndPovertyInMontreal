@@ -12,31 +12,31 @@ This website explores the correlation or lack thereof between crime and poverty 
 
 ## Screenshots
 #### Header component
-![image](/uploads/6c7075b9158d0405c66f39e4462f6458/image.png){width=900 height=223}
+<img width="1689" height="416" alt="image" src="https://github.com/user-attachments/assets/6d6701f2-d727-45a7-8c42-e2b1648433e5" />
 
 #### Poverty By Household chart
-![image](/uploads/dae6e113b72726acc4421eba45c8f471/image.png){width=888 height=600}
+<img width="1250" height="846" alt="image" src="https://github.com/user-attachments/assets/563aa538-7b4a-4aa4-8daa-2ed142c2a871" />
 
 #### Poverty By Age chart
-![image](/uploads/714d5233ac9654378653986e247b5b0b/image.png){width=876 height=600}
+<img width="1229" height="840" alt="image" src="https://github.com/user-attachments/assets/d44318f6-72e2-4ae8-bb6a-5a1300a48e36" />
 
 #### Poverty By Age filtered by a neigbourhood
-![image](/uploads/f7e86d6c23a72a5cf3f9e799315e6580/image.png){width=852 height=600}
+<img width="1199" height="843" alt="image" src="https://github.com/user-attachments/assets/95f1ddff-b361-4835-8558-980e90e8c4df" />
 
 #### Poverty By Income chart
-![image](/uploads/24dd56cafcf5b52bba0034504680e8ff/image.png){width=900 height=568}
+<img width="1245" height="785" alt="image" src="https://github.com/user-attachments/assets/177d29ed-7eb9-4e68-a372-24ea59260e7d" />
 
 #### Crime graph
-![image](/uploads/7dfbfa8a82a406eccb1c5a2da47d6de5/image.png){width=900 height=558}
+<img width="1245" height="763" alt="image" src="https://github.com/user-attachments/assets/c9cc10cc-4f6e-4185-bada-d9e4785b7178" />
 
 #### Crime graph filtered by crime type
-![image](/uploads/9196892b750cfad74bd6d85063ffab52/image.png){width=900 height=551}
+<img width="1245" height="759" alt="image" src="https://github.com/user-attachments/assets/15c295fa-cf4f-44c2-9ed4-5e3457ea5ea6" />
 
 #### Map
-![image](/uploads/b1b31d7248d1f4ffde5484c495af94de/image.png){width=878 height=600}
+<img width="1378" height="984" alt="image" src="https://github.com/user-attachments/assets/da0bcb0d-80c7-44e4-80d6-f76f1db890a5" />
 
 #### Footer
-![image](/uploads/dd4f76dafa9b965db5b1d25367c36104/image.png){width=900 height=39}
+<img width="1829" height="65" alt="image" src="https://github.com/user-attachments/assets/bcb46297-605a-4176-8954-8d6321f96bbd" />
 
 ## Structure
 (Used ai for the structure)
